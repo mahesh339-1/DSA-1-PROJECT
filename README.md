@@ -6,7 +6,7 @@ Team 11:
 
 P. Kaushik, 2620030525, GitHub: <username>
 V. Mahesh, 2620030339, GitHub: <username>
-K. Rahul, 2620030499, GitHub: <username>
+K. Rahul Datta Reddy, 2620030499, GitHub: <username>
 
 Subject: Data Structures and Algorithms 1 (2026-27)
 Faculty: Dr Nallabothu Shivakrishna
