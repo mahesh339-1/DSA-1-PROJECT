@@ -4,7 +4,7 @@ ExamDesk: Results and Evaluation
 
 Team 11:
 
-P. Kaushik, 2620030525, GitHub: <username>
+P.  Sai Kaushik, 2620030525, GitHub: <username>
 V. Mahesh, 2620030339, GitHub: <username>
 K. Rahul Datta Reddy, 2620030499, GitHub: <username>
 
